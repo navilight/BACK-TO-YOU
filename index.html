@@ -1276,7 +1276,7 @@ document.addEventListener("DOMContentLoaded", function() {
     mPayment.classList.remove('m-hidden');
     activateStep(2);
 
-    fetch('YOUR_MAKE_WEBHOOK_URL', {
+    fetch('https://hook.us2.make.com/ldtn904hh417vb6diaixkxk01pby43m4', {
       method:'POST', headers:{'Content-Type':'application/json'},
       body: JSON.stringify({ ten:name, sdt:phone, email:email, dia_chi:address,
         trang_thai:'dang_ky',
@@ -1305,7 +1305,7 @@ document.addEventListener("DOMContentLoaded", function() {
     activateStep(3);
     document.getElementById('m-confirm-email').textContent = userData.email;
 
-    fetch('YOUR_MAKE_WEBHOOK_URL', {
+    fetch('https://hook.us2.make.com/ldtn904hh417vb6diaixkxk01pby43m4', {
       method:'POST', headers:{'Content-Type':'application/json'},
       body: JSON.stringify({ ten:userData.name, sdt:userData.phone, email:userData.email,
         dia_chi:userData.address, trang_thai:'da_chuyen_khoan',
